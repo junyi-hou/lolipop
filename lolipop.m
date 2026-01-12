@@ -48,7 +48,7 @@ static void lolipop_crush (NSPoint current_position, NSSize current_geometry,
   CGFloat dy = current_position.y - lolipop.previous_position.y;
 
   CGFloat distance = hypot (dx, dy);
-  CGFloat duration = 0.6 * tanh (distance / 400);
+  CGFloat duration = 0.2 * tanh (distance / 400);
 
   NSScreen *screen = view.window.screen ?: [NSScreen mainScreen];
   int       frames = ceil (duration * screen.maximumFramesPerSecond);
